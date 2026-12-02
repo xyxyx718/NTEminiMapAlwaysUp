@@ -6,6 +6,8 @@
 
 支持 `HTGame.exe` 和 `NTECloudGame.exe`。不读取游戏内存，不修改游戏文件，不安装自启动。
 
+[![Listed in Awesome NTE](https://raw.githubusercontent.com/zzstar101/awesome-nte/main/assets/badge-listed.svg)](https://github.com/zzstar101/awesome-nte)
+
 ## 下载与启动
 
 从 [Releases](https://github.com/xyxyx718/NTEminiMapAlwaysUp/releases) 下载 ZIP，完整解压到可写文件夹，优先双击 **启动小地图.cmd**。不要直接在压缩包内运行。
