@@ -1,5 +1,12 @@
 # NTEminiMapAlwaysUp
 
+> [!IMPORTANT]
+> **本项目已停止维护。**《异环》官方已公布 1.6 版本的小地图优化，届时可以分别设置步行和驾驶时的小地图旋转方式。感谢大家一路以来的使用和支持！
+
+![《异环》1.6 版本小地图功能优化预览](Assets/nte-1.6-minimap-preview.png)
+
+截图来源见[《异环》官方 B 站动态](https://www.bilibili.com/opus/1279812467280576535)。
+
 <img src="Assets/app-icon.png" width="128" alt="NTEminiMapAlwaysUp icon">
 
 让《异环 / Neverness to Everness》的小地图箭头始终朝上。程序捕获游戏窗口，识别箭头方向，将旋转后的小地图以鼠标穿透窗口覆盖在原位置。
